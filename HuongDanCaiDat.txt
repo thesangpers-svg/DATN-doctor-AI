@@ -1,0 +1,47 @@
+HƯỚNG DẪN CÀI ĐẶT SOURCE CODE
+1.Chuẩn bị trước khi cài đặt
+Cài đặt Git (để clone repo về máy)
+Cài đặt Python
+Cài đặt Node.js và npm phiên bản mới nhất, dùng cho cả frontend & backend
+Một trình soạn code là Visual Studio Code
+2.Cài đặt
+Clone project về máy
+Mở terminal hoặc Git Bash và nhập:
+git clone https://github.com/thesangpers-svg/DATN.git
+Sau khi clone xong gõ:
+cd DNTN
+Bạn sẽ nhìn thấy hai thư mục chính: Doctor-AI và Booking-care
+2.1 cài đặt Booking-care
+Vào folder Booking-care:
+cd Booking-care
+Cài các thư viện cần thiết:
+npm install
+Tạo file cấu hình. Nếu backend dùng .env, bạn sẽ cần tạo file đó tương tự:
+cp .env.example .env
+Rồi chỉnh lại thông tin trong .env như:
+PORT=...
+DB_URL=...
+JWT_SECRET=...
+Khởi động Trong terminal:
+npm start
+Nếu lệnh trên không chạy được, thử:
+node index.js
+hoặc như dưới đây tuỳ vào cách project cấu hình.
+npm run dev
+Khi chạy thành công, backend thường sẽ listen ở cổng như:
+http://localhost:5000
+2.2 cài đặt Doctor-AI
+Mở terminal mới, chuyển tới thư mục Doctor-AI để chạy file pỵthon:	
+cd Doctor-AI
+Cài các thư viện cần thiết:
+pip install -r requirements.txt 
+Khởi động Trong terminal:
+python app.py
+
+Khi chạy xong thường sẽ open trên trình duyệt
+
+
+
+
+
+
